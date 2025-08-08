@@ -2,7 +2,7 @@ As of version `1.0.2`, the library will include:
 - `yara_x_capi.dll` for Windows x64
 - `libyara_c_capi.so` for Linux x64
 
-Mac OSX binaries are not included as I don't have any Macbooks.
+Mac OSX binaries are not included because I don't own any Macbooks.
 
 If you do not trust the CAPIs that are included, you are free to compile your own. The steps below will help.
 
