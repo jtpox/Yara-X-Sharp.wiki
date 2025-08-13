@@ -1,6 +1,6 @@
 As of version `1.0.2`, the library will include:
 - `yara_x_capi.dll` for Windows x64
-- `libyara_c_capi.so` for Linux x64
+- `libyara_x_capi.so` for Linux x64
 
 Mac OSX binaries are not included because I don't own any Macbooks.
 
